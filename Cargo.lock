@@ -795,17 +795,17 @@ dependencies = [
 [[package]]
 name = "tpt-crypto-core"
 version = "0.1.0"
-source = "git+https://github.com/tpt-solutions/tpt-crypto#8b73d9b13cb1432547a03dd58d8cf8d6231e3784"
+source = "git+https://github.com/tpt-solutions/tpt-crypto#be5e0b72ed802bc69732e26a6119653163bbf16b"
 
 [[package]]
 name = "tpt-crypto-ct"
 version = "0.1.0"
-source = "git+https://github.com/tpt-solutions/tpt-crypto#8b73d9b13cb1432547a03dd58d8cf8d6231e3784"
+source = "git+https://github.com/tpt-solutions/tpt-crypto#be5e0b72ed802bc69732e26a6119653163bbf16b"
 
 [[package]]
 name = "tpt-crypto-curve"
 version = "0.1.0"
-source = "git+https://github.com/tpt-solutions/tpt-crypto#8b73d9b13cb1432547a03dd58d8cf8d6231e3784"
+source = "git+https://github.com/tpt-solutions/tpt-crypto#be5e0b72ed802bc69732e26a6119653163bbf16b"
 dependencies = [
  "tpt-crypto-core",
  "tpt-crypto-ct",
@@ -816,7 +816,7 @@ dependencies = [
 [[package]]
 name = "tpt-crypto-field"
 version = "0.1.0"
-source = "git+https://github.com/tpt-solutions/tpt-crypto#8b73d9b13cb1432547a03dd58d8cf8d6231e3784"
+source = "git+https://github.com/tpt-solutions/tpt-crypto#be5e0b72ed802bc69732e26a6119653163bbf16b"
 dependencies = [
  "tpt-crypto-ct",
 ]
@@ -824,16 +824,15 @@ dependencies = [
 [[package]]
 name = "tpt-crypto-hash"
 version = "0.1.0"
-source = "git+https://github.com/tpt-solutions/tpt-crypto#8b73d9b13cb1432547a03dd58d8cf8d6231e3784"
+source = "git+https://github.com/tpt-solutions/tpt-crypto#be5e0b72ed802bc69732e26a6119653163bbf16b"
 dependencies = [
  "tpt-crypto-core",
- "tpt-crypto-ct",
 ]
 
 [[package]]
 name = "tpt-crypto-sig"
 version = "0.1.0"
-source = "git+https://github.com/tpt-solutions/tpt-crypto#8b73d9b13cb1432547a03dd58d8cf8d6231e3784"
+source = "git+https://github.com/tpt-solutions/tpt-crypto#be5e0b72ed802bc69732e26a6119653163bbf16b"
 dependencies = [
  "tpt-crypto-core",
  "tpt-crypto-ct",
